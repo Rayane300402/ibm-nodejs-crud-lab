@@ -39,7 +39,6 @@ router.get("/:email", (req, res) => {
 // POST request: Create a new user
 // curl --request POST 'localhost:5000/user?firstName=Jon&lastName=Lovato&email=jonlovato@theworld.com&DOB=10/10/1995'
 router.post("/", (req, res) => {
-  console.log(req);
   users.push({
     firstName: req.query.firstName,
     lastName: req.query.lastName,
